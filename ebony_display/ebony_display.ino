@@ -747,6 +747,13 @@ static void pageVersionsUpdate()
     text(modemVer, 6, 146, &fonts::Font0, dim, top_left, 308);
   }
 
+  // Source code. Full URLs (too wide for 320 px, so the shared prefix is shown once):
+  //   https://github.com/uhi22/ccs32ebony
+  //   https://github.com/uhi22/esp32-2.8inch-touch-cheap-yellow-display
+  text("Source on github.com/uhi22:", 6, 174, &fonts::Font0, TFT_LIGHTGREY, top_left, 308);
+  text("  ccs32ebony  (the ebony box)", 6, 188, &fonts::Font0, TFT_CYAN, top_left, 308);
+  text("  esp32-2.8inch-touch-cheap-yellow-display", 6, 200, &fonts::Font0, TFT_CYAN, top_left, 308);
+
   char stamp[48];
   snprintf(stamp, sizeof(stamp), "display build %s %s", __DATE__, __TIME__);
   text(stamp, 6, 228, &fonts::Font0, TFT_DARKGREY, top_left, 308);
