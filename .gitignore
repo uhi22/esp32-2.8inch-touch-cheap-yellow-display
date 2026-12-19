@@ -1,0 +1,8 @@
+# Local configuration with secrets (Wi-Fi password). Template: ebony_display/cyd_config.example.h
+cyd_config.h
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
